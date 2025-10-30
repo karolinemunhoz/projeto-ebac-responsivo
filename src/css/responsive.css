@@ -1,0 +1,42 @@
+@media screen and (max-width: 1023px) and (min-width: 641px) {
+    main,
+    .cabecalho {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+
+    .sobre-a-loja {
+        flex-direction: column;
+    }
+
+    .lista-produtos {
+        display: grid;
+        grid-template-columns: repeat(2, 49.5%);
+        column-gap: 1%;
+        row-gap: 5%;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    main,
+    .cabecalho {
+        max-width: 80%;
+        margin: 0 auto;
+    }
+
+    .cabecalho .menu {
+        flex-direction: column;
+    }
+
+    .sobre-a-loja {
+        flex-direction: column;
+    }
+
+    .lista-produtos {
+        display: grid;
+        grid-template-columns: repeat(1, 100%);
+        column-gap: 1%;
+        row-gap: 2%;
+    }
+
+}

@@ -1,0 +1,85 @@
+html {
+    font-family: 'Pacifico', cursive;
+    background-color: rgb(250, 239, 241);
+}
+
+.container {
+    background-color: rgb(241, 158, 179);
+    padding: 20px 0;
+}
+
+.cabecalho, 
+.sobre-a-loja, 
+.produtos {
+    max-width: 1024px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;   
+    align-items: center;
+    color: #fff;
+}
+
+.menu {
+    display: flex;
+    gap: 15px;
+}
+
+.sobre-a-loja {
+    display: flex;
+    padding-top: 40px;
+    gap: 40px;
+    color: rgb(241, 158, 179);
+}
+
+.subtitulo {
+    margin-bottom: 30px;
+    border-bottom: 2px solid rgb(177, 118, 133);
+    color: rgb(177, 118, 133);
+}
+
+.produtos .subtitulo {
+    margin: 30px 0;
+}
+
+.produtos .produto {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.produto h3 {
+    color: rgb(177, 118, 133);
+    font-size: 20px;
+}
+
+.produto p {
+    color: rgb(241, 158, 179);
+}
+
+.produto button {
+    padding: 5px;
+    border: none;
+    background-color: rgb(177, 118, 133);
+    color: #fff;
+    font-family: 'Pacifico', cursive;
+    font-size: 18px;
+}
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 24.25%);
+    column-gap: 1%;
+    row-gap: 5%;
+}
+
+.lista-produtos img {
+    -webkit-box-shadow: 0px 0px 10px 1px #B17685; 
+    box-shadow: 0px 0px 10px 1px #B17685;
+}
+
+
+
